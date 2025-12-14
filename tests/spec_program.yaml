@@ -1,0 +1,16 @@
+- load_const:
+    addr: 429
+    const: 470
+
+- read_mem:
+    from_addr: 812
+    to_addr: 661
+
+- write_mem:
+    offset: 114
+    from_addr: 275
+    base_addr: 179
+
+- bswap:
+    from_addr: 195
+    to_addr: 404
