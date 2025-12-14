@@ -1,0 +1,19 @@
+# Инициализация исходного массива (адреса 10–14)
+- load_const: { addr: 10, const: 100 }
+- load_const: { addr: 11, const: 200 }
+- load_const: { addr: 12, const: 300 }
+- load_const: { addr: 13, const: 400 }
+- load_const: { addr: 14, const: 500 }
+
+# Указатель на целевую область: memory[50] = 30
+- load_const: { addr: 50, const: 30 }
+
+# Копирование по одному элементу с использованием write_mem
+# write_mem offset=0, from_addr=10, base_addr=50 → запишет в memory[30+0]
+- write_mem: { offset: 0, from_addr: 10, base_addr: 50 }
+
+# offset=1 → memory[31], и т.д.
+- write_mem: { offset: 1, from_addr: 11, base_addr: 50 }
+- write_mem: { offset: 2, from_addr: 12, base_addr: 50 }
+- write_mem: { offset: 3, from_addr: 13, base_addr: 50 }
+- write_mem: { offset: 4, from_addr: 14, base_addr: 50 }
